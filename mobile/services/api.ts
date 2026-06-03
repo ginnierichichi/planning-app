@@ -1,8 +1,11 @@
 import Constants from 'expo-constants';
 import { PlanningApplication, AppNotification } from '../types';
 
-let BASE_URL: string =
-  (Constants.expoConfig?.extra?.apiUrl as string) || 'http://localhost:3001';
+const extraApiUrl =
+  (Constants.expoConfig?.extra?.apiUrl as string) ||
+  (Constants.manifest as any)?.extra?.apiUrl as string;
+
+let BASE_URL: string = extraApiUrl || 'http://localhost:3001';
 
 export function setApiUrl(url: string): void {
   BASE_URL = url.replace(/\/$/, '');

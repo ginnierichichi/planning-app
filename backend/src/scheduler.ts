@@ -13,8 +13,8 @@ import { PlanningApplication } from './types';
 // Polling intervals in hours. Decided apps get their own slower schedule.
 const INTERVALS = {
   parishListHours: 9,       // Heather parish list re-scan
-  activeDetailsHours: 2,    // Details + timeline for in-progress applications
-  activeDocumentsHours: 4,  // Documents tab for in-progress applications
+  activeDetailsHours: 6,    // Details + timeline for in-progress applications
+  activeDocumentsHours: 12, // Documents tab for in-progress applications
   decidedDetailsHours: 24,  // Wind-down: still check once a day after decision
   // Decided apps: skip documents polling entirely — nothing changes post-decision
 };

@@ -13,8 +13,8 @@
       "ward": "Sence Valley",
       "applicant": "Mrs S Richichi",
       "dateReceived": "23 Jan 2026",
-      "lastChecked": "2026-06-03T14:45:01.225Z",
-      "lastChanged": "2026-06-03T11:05:01.508Z",
+      "lastChecked": "2026-06-03T15:15:00.538Z",
+      "lastChanged": "2026-06-03T16:43:57.950Z",
       "timeline": [
         {
           "date": "",
@@ -47,25 +47,108 @@
           "isCompleted": false
         }
       ],
-      "documents": [],
-      "snapshotHash": "d091d434642daa7987f1a97cd6fc8e59",
+      "documents": [
+        {
+          "name": "Select this document",
+          "type": "05 May 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "08 Apr 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "24 Mar 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "24 Mar 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "24 Mar 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "24 Mar 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "27 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "26 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "24 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "12 Feb 2026",
+          "date": "Photo"
+        },
+        {
+          "name": "Select this document",
+          "type": "10 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Report"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Application Form"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        }
+      ],
+      "snapshotHash": "5367b8a726e19dda182ac62d5364ece0",
       "isPinned": true,
       "isTracked": true,
-      "source": "nwleics"
+      "source": "nwleics",
+      "lastCheckedDocuments": "2026-06-03T16:43:57.950Z"
     },
     {
       "id": "T9BC7SLR0SF00",
-      "reference": "T9BC7SLR0SF00",
+      "reference": "26/00076/PIP",
       "url": "https://plans.nwleics.gov.uk/public-access/applicationDetails.do?activeTab=details&keyVal=T9BC7SLR0SF00",
-      "description": "",
-      "address": "",
-      "status": "Unknown",
+      "description": "Permission in Principle for the erection of 4 detached dwellings with garaging and associated works",
+      "address": "Corner Farm 2 Main Street Heather Coalville Leicestershire LE67 2QP",
+      "status": "Validated",
       "applicationType": "",
       "caseOfficer": "",
       "parish": "",
       "ward": "",
       "applicant": "",
-      "dateReceived": "",
+      "dateReceived": "Fri 23 Jan 2026",
+      "dateValid": "Thu 29 Jan 2026",
       "timeline": [
         {
           "date": "",
@@ -77,13 +160,13 @@
           "date": "",
           "title": "Under Validation",
           "description": "Application is being checked and validated",
-          "isCompleted": false
+          "isCompleted": true
         },
         {
           "date": "",
           "title": "Validated",
           "description": "Application has been validated and is now being processed",
-          "isCompleted": false
+          "isCompleted": true
         },
         {
           "date": "",
@@ -98,15 +181,126 @@
           "isCompleted": false
         }
       ],
-      "documents": [],
-      "snapshotHash": "d091d434642daa7987f1a97cd6fc8e59",
-      "isPinned": false,
-      "isTracked": true,
-      "lastChecked": "2026-06-03T14:45:03.687Z",
-      "lastChanged": "2026-06-03T14:30:33.889Z",
+      "documents": [
+        {
+          "name": "Select this document",
+          "type": "05 May 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "08 Apr 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "06 Mar 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "26 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "24 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "12 Feb 2026",
+          "date": "Photo"
+        },
+        {
+          "name": "Select this document",
+          "type": "10 Feb 2026",
+          "date": "Consultation Response"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Report"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Report"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Application Form"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        },
+        {
+          "name": "Select this document",
+          "type": "29 Jan 2026",
+          "date": "Drawing"
+        }
+      ],
+      "snapshotHash": "e8343c4aa9d518db501aa099474d58b8",
+      "lastChecked": "2026-06-03T16:44:27.800Z",
+      "lastCheckedDocuments": "2026-06-03T16:44:27.800Z",
+      "lastChanged": "2026-06-03T16:44:27.800Z",
       "source": "nwleics"
     }
   ],
   "pushTokens": [],
-  "notifications": []
+  "notifications": [
+    {
+      "id": "oq7p7vyh4xsmpyaqbyg",
+      "applicationId": "T9BC7SLR0SF00",
+      "applicationRef": "T9BC7SLR0SF00",
+      "type": "new_document",
+      "title": "New Document: T9BC7SLR0SF00",
+      "body": "16 new documents uploaded",
+      "timestamp": "2026-06-03T16:44:03.208Z",
+      "isRead": false
+    },
+    {
+      "id": "2al96p5m1gwmpyaq7wf",
+      "applicationId": "T9BBUELR0SF00",
+      "applicationRef": "26/000075/PIP",
+      "type": "new_document",
+      "title": "New Document: 26/000075/PIP",
+      "body": "16 new documents uploaded",
+      "timestamp": "2026-06-03T16:43:57.951Z",
+      "isRead": false
+    }
+  ],
+  "subscriptions": [
+    {
+      "deviceId": "",
+      "token": "",
+      "subscribedAppIds": [
+        "T9BC7SLR0SF00"
+      ],
+      "registeredAt": "2026-06-03T16:49:45.058Z"
+    }
+  ]
 }

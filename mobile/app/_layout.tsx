@@ -5,11 +5,21 @@ import { Stack, useRouter } from 'expo-router';
 import * as Notifications from 'expo-notifications';
 import { addNotificationResponseListener } from '../services/notifications';
 import LoadingScreen from '../components/LoadingScreen';
+import { getStoredApiUrl } from '../services/storage';
+import { setApiUrl } from '../services/api';
 
 export default function RootLayout() {
   const router = useRouter();
   const responseListenerRef = useRef<Notifications.Subscription | undefined>(undefined);
   const [appReady, setAppReady] = useState(false);
+  const [urlReady, setUrlReady] = useState(false);
+
+  useEffect(() => {
+    getStoredApiUrl().then((saved) => {
+      if (saved) setApiUrl(saved);
+      setUrlReady(true);
+    });
+  }, []);
 
   // Notification tap handler — set up once, regardless of loading state
   useEffect(() => {
@@ -27,8 +37,8 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
     <View style={styles.root}>
-      {/* Main app — renders behind the loading screen so it's ready to show */}
-      <Stack screenOptions={{ headerShown: false }}>
+      {/* Main app — only mount tabs after stored API URL has been applied */}
+      {urlReady && <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen
           name="application/[id]"
@@ -77,7 +87,7 @@ export default function RootLayout() {
             presentation: 'modal',
           }}
         />
-      </Stack>
+      </Stack>}
 
       {/* Loading screen sits on top and fades out when init is complete */}
       {!appReady && (

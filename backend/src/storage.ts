@@ -116,8 +116,11 @@ export function upsertDeviceToken(deviceId: string, token: string): void {
 
 export function subscribeDeviceToApp(deviceId: string, appId: string): void {
   const data = loadData();
-  const device = data.subscriptions.find((s) => s.deviceId === deviceId);
-  if (!device) return;
+  let device = data.subscriptions.find((s) => s.deviceId === deviceId);
+  if (!device) {
+    device = { deviceId, token: '', subscribedAppIds: [], registeredAt: new Date().toISOString() };
+    data.subscriptions.push(device);
+  }
   if (!device.subscribedAppIds.includes(appId)) {
     device.subscribedAppIds.push(appId);
     saveData(data);
