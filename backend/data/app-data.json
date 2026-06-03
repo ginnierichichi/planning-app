@@ -1,0 +1,112 @@
+{
+  "applications": [
+    {
+      "id": "T9BBUELR0SF00",
+      "reference": "26/000075/PIP",
+      "url": "https://plans.nwleics.gov.uk/public-access/applicationDetails.do?activeTab=details&keyVal=T9BBUELR0SF00",
+      "description": "Permission in Principle for the erection of 1 self-build dwelling with garage and associated works",
+      "address": "Corner Farm, 2 Main Street, Heather, Coalville, Leicestershire, LE67 2QP",
+      "status": "Unknown",
+      "applicationType": "Permission in Principle",
+      "caseOfficer": "Dee Wood",
+      "parish": "Heather",
+      "ward": "Sence Valley",
+      "applicant": "Mrs S Richichi",
+      "dateReceived": "23 Jan 2026",
+      "lastChecked": "2026-06-03T14:45:01.225Z",
+      "lastChanged": "2026-06-03T11:05:01.508Z",
+      "timeline": [
+        {
+          "date": "",
+          "title": "Application Received",
+          "description": "Application validated and added to the system",
+          "isCompleted": true
+        },
+        {
+          "date": "",
+          "title": "Under Validation",
+          "description": "Application is being checked and validated",
+          "isCompleted": false
+        },
+        {
+          "date": "",
+          "title": "Validated",
+          "description": "Application has been validated and is now being processed",
+          "isCompleted": false
+        },
+        {
+          "date": "",
+          "title": "Decision Pending",
+          "description": "Awaiting decision from planning authority",
+          "isCompleted": false
+        },
+        {
+          "date": "",
+          "title": "Decision Issued",
+          "description": "Final decision has been issued and published",
+          "isCompleted": false
+        }
+      ],
+      "documents": [],
+      "snapshotHash": "d091d434642daa7987f1a97cd6fc8e59",
+      "isPinned": true,
+      "isTracked": true,
+      "source": "nwleics"
+    },
+    {
+      "id": "T9BC7SLR0SF00",
+      "reference": "T9BC7SLR0SF00",
+      "url": "https://plans.nwleics.gov.uk/public-access/applicationDetails.do?activeTab=details&keyVal=T9BC7SLR0SF00",
+      "description": "",
+      "address": "",
+      "status": "Unknown",
+      "applicationType": "",
+      "caseOfficer": "",
+      "parish": "",
+      "ward": "",
+      "applicant": "",
+      "dateReceived": "",
+      "timeline": [
+        {
+          "date": "",
+          "title": "Application Received",
+          "description": "Application validated and added to the system",
+          "isCompleted": true
+        },
+        {
+          "date": "",
+          "title": "Under Validation",
+          "description": "Application is being checked and validated",
+          "isCompleted": false
+        },
+        {
+          "date": "",
+          "title": "Validated",
+          "description": "Application has been validated and is now being processed",
+          "isCompleted": false
+        },
+        {
+          "date": "",
+          "title": "Decision Pending",
+          "description": "Awaiting decision from planning authority",
+          "isCompleted": false
+        },
+        {
+          "date": "",
+          "title": "Decision Issued",
+          "description": "Final decision has been issued and published",
+          "isCompleted": false
+        }
+      ],
+      "documents": [],
+      "snapshotHash": "d091d434642daa7987f1a97cd6fc8e59",
+      "isPinned": false,
+      "isTracked": true,
+      "lastChecked": "2026-06-03T14:45:03.687Z",
+      "lastChanged": "2026-06-03T14:30:33.889Z",
+      "source": "nwleics"
+    }
+  ],
+  "pushTokens": [],
+  "notifications": []
+}
